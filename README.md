@@ -143,7 +143,7 @@ CGPA: 7.0 / 10
 
 - GitHub: https://github.com/FoulSpark  
 - LinkedIn: https://www.linkedin.com/in/mayank-rautiya-58010a2b0  
-
+- Gmail: mayankrautiya3@gmail.com
 ---
 
 ## ⚡ Philosophy
